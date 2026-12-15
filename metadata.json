@@ -1,0 +1,6 @@
+{
+  "name": "Skybound",
+  "description": "A stylized 3D open-world aircraft exploration and arcade aerial combat game set over a procedurally generated island.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

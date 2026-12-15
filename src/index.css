@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b1622;
+    color: #e6fff2;
+    font-family: 'Chakra Petch', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+}
+
+.font-hud {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-glow {
+  text-shadow: 0 0 8px rgba(120, 255, 171, 0.55), 0 1px 2px rgba(0, 12, 8, 0.85);
+}
+
+.hud-glow-warn {
+  text-shadow: 0 0 10px rgba(255, 179, 71, 0.65), 0 1px 2px rgba(20, 8, 0, 0.9);
+}
+
+.hud-glow-danger {
+  text-shadow: 0 0 12px rgba(255, 65, 65, 0.75), 0 1px 2px rgba(24, 0, 0, 0.9);
+}
+
+/* Custom sleek scrollbars for config modal */
+.sky-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.sky-scroll::-webkit-scrollbar-track {
+  background: rgba(6, 18, 28, 0.7);
+}
+.sky-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 255, 171, 0.35);
+  border-radius: 3px;
+}
+.sky-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 255, 171, 0.6);
+}
